@@ -1,53 +1,207 @@
 {
-  "updated": "2026-12-24T09:53:05.328895+00:00",
+  "updated": "2026-12-25T01:05:18.567190+00:00",
   "india": [
-    {
-      "title": "ElectricPe Enters India’s Electric Two-Wheeler Market",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdHFiNHRDUWFDYjc5Z2VGcEZoYzZmeGJXUExOaW9DcHcwemRic3RsekZzVVY1WC1VR2VyMmwxWm9SRmlnQTducHc2M3lxbkZvRmJfUTlBOUVGQmRRLUJSRHAxRi1MZkpuaExWZXhueENWaGRKUnZYeURTNUtBTWpGeWM3UXp6Z1E5RmwwR2tWbw?oc=5",
-      "source": "Machine Maker",
-      "published": "2026-12-24T08:53:09+00:00"
-    },
-    {
-      "title": "India's EV Manufacturing Scheme Gets No Global Takers; Why Are Tesla & Other Giants Staying Away?",
-      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNSk9BZFBoR055Wm1qSWVYajlRUjd1ZUxNVjVXa0VsNWZ2S21YYTN0c3hyckFvR19uWThrUzlJU0NyTFVxRmxUSlQzNXlvQVYxeWdNZDE5eVNJd3I2a0VSY2x2R093Q3pUOUdIQnhtYVh6S083eWNBNlktOE1jQWJKZjdQazlvTTRSRHhCTEhJc2VkN2puZkpqV2puUFRDUloyVnpTZ3FtQkk0MDZVS2pnejM4WGdqaVg5RUpaWGM3V2xQRWpiQVpTSk5TN3l0YUZDZ2w2RFJwamxPV0MwSlB4VDJpNFB2T0pNWjY0RWlnaTlZbU3SAfgBQVVfeXFMUGtsWURQTVBXMm5pTjdOaFFFLUliU0tNaEZMRS1mLU4tS3FDdEFBUURGNk1kT1dGa1hsX1R1VHNOOFVrX0hyUUdyVGZ5cHNuN0Z6bEgxOXpBem5jWGpxN3hXVG5Ob3RQNnNOT2hzbXdXbU5PNkdoNVZLcEFUSEQybzVPYUxnVGxmUDNsdUFaSE5nQ0hQM1pPWUR3c1dieGVGcmxNNGNFYjMxWjYxSDFoYUZoYU5CNy1FLXpjblJ2SkxzRnNWTnVJS1VGUHZrRFVsOVJKM1JkUmo5RnZGUWt2S05fQ3pwQTAwVFpfY084SUFpdGdGQnc5TXY?oc=5",
-      "source": "Business Today",
-      "published": "2026-12-24T08:28:43+00:00"
-    },
-    {
-      "title": "Mahindra Beacon (BE 07): Debut 11 Jan 2027, Price ₹18-35 Lakh",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1ZNVNqZlpiQTRoazh1Q2lRRlBBUWdtRzJseWYzQUg3SGFaSjB0QjNIQmEzRHFKVHgyLXBkdkVkUmlPbG84bXZUZVFLeWFlTGE2?oc=5",
-      "source": "MotorOctane",
-      "published": "2026-12-24T08:28:08+00:00"
-    },
-    {
-      "title": "Indian Auto Industry: Record 2026 Growth, CAFE-3 & EVs Shape 2027",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUzhYWU9OY0tPc1Q1Y3NYbXFGQWtaZ0RwT0ZqQ2tlWm5oeGJfRGFYUmlTVnl6bmNjdXc0RkVxa0pRam5ZaVQwWk44aDh1N0R5aGJyVTZhR0Nrc3F2TDNQUFBkYldmSE40S1ZvLTVnUGJTbjdpWEJFQlRnMVdDN1U0cWNjNDhXVHRjU0ZMeUNsdDluWWltdGpqbmJlaWYxdGpMaUVGS3FTQlNKLWtIMjNyUE95a9IBuAFBVV95cUxQZzRnbWZWUzYxakJLSDR3UlE2UXdnczV5OHc5QU1mejhnXzU1NzJoMnBNSEFUQVRfejA1dElWWk9HM3VUWm8xTGt2b0o3Z1FZMEJncjc4UU9mdnhmMHZIZENadFdvNFl6VUxyTUNTOW9XTHlmcXM5T21UNVlxT1dSLVdRdVFRY0tLUmp1VkI0OFRVMlRweUVZSGhHczhla3Q0ei1TQ1ZtN0kxS1JHY3Y4NTk1QXpMOE5O?oc=5",
-      "source": "Rediff MoneyWiz",
-      "published": "2026-12-24T08:26:15+00:00"
-    },
-    {
-      "title": "The EV Component Industry In India To Grow By About 30% CAGR Up To 2030",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORkR5dXpmZVBpbE44QVE4VUljb1RsX3R2Sjd3VG54d3oxLXVKTnVfMVZ0TlpuTGpKRVVwb0VRUUxHejJNb2QyeGEyV1ZuM08ySXFVR3pSU0ZrVy1pc0J0QmtLYWpYZ2MxV0ZxemtKOHF4dEdTSjBnZEdsNzRSS2loUzc0SEN5RWN5czhLN3RrQ2pfSGo2VGVFMW9yVEdfcnpQYm40RmtGSGpSZTZSWnZXVnlNa01XNEI0X2Qw?oc=5",
-      "source": "Electronics For You BUSINESS",
-      "published": "2026-12-24T07:48:03+00:00"
-    },
-    {
-      "title": "Hero Files Design Patents For Two Electric Mopeds In India; Yulu Could Be Rival",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWElXNFYzVVBlMU51aGRCdUU1YVZBQmZqMmRFMTh0VzBRQ0xHanVyWWdWdVBkNG5GMGFSWWJ2Q1BCQ21mcWVKOWxOaUNPcXlrR2FSNER3VjZESXNTZHgtME9RdkZIRm9pdUd2d3JaZGE5bkl1R2hBbUxDeWc2TlNja290TkxkWkVLQWtOQ0lFV1BzV2hBZlRrWUZic3ZIQjFYYXZXYmVfTGc0RkdvNG1vcUxFQmtyeVJBbWfSAcIBQVVfeXFMTm90M1NudmtWUGEwWDRtQjc0WER6Z3g5RVo4c1hlWlJhd1NCa2RkSWJKVzlLS3RueGU3WmF0YV9lWUl5QXotMVl3dWE3YURMNnlCZ0FtYkJGVktWUzNzbE00R0JfVVZuQ0M2eHhsbFNCdGp5VVdBUVNNUmpOemJBdEpiRFNSWFpab0VZUzlKMDNVM2tRYmZ5TXA4ZFFDMTgzT1dhcHB5ZVoyLUZkcXVWVUF0U1JnVzByZ3VmR2tvVG90OFE?oc=5",
-      "source": "CarAndBike",
-      "published": "2026-12-24T06:47:09+00:00"
-    },
     {
       "title": "Eicher Motors backs EV scooter startup Bounce in $27 million equity round led by Sofina",
       "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOM3U4U1QyM3RUemxJMWdPZlFxUDBFa1VNOFBLODhKRDhhcXl1ODlVUkRmZXhzT0hPajRQWWhuVWoxcC1kNHhHZ1NrUWNFR2t5V19GVC10clUtU3lnbnN1b2hJWTFxXzhDeEpCb2lKY04tLTVyZTBpUkRydHpRSnoxX2NZWThMZ01LVWp0NGVBQXQ1ZU9YQ09WYkcwSU5lVndxWkZ2OGlVM1owbWtrVUdCSllqZDhubHBxdkV1eVlpbHdPLUNvUm9hWXc0TGpSczBvMGExVlhibUhOUHBzT285MFA0ak95eURnV0p4VjV3ay1EcGRlOTVsbtIB_gFBVV95cUxNd0ItMkpUMGV6WVhfSDZPd0JmZk5NdWxxTXpTSUlaRlJIXzVmTmlwWkNGdVRzNDhqcXlpcEtFUjluWnRrQkduWDZ5Vm9id1NQX1cyZUU4c2MxQ1pqUEQ1b0xKTTR0YzNLRlpkeDBNSDBsb1phaldEWFJCS3pkQ09FaFdVX044TVdka1lUS3ViaV96dnVqUmFrVHdBWExZSDQ1SEV1U25ueEZvQjl0Z2dJczVXRlZhZlhra3Q2U0xOd01HdFhfUnJGOEdsOF80dVJNVkpBOG9GVEpRbkFMbmhwSGo4bThCWndxWDNtejZnRE5JQy1nd2czdDFGdzExdw?oc=5",
       "source": "rajasthan.economictimes.indiatimes.com",
-      "published": "2026-12-24T06:08:28+00:00"
+      "published": "2026-12-24T17:44:28+00:00"
     },
     {
-      "title": "India’s EV companies are exploring revenue streams beyond vehicle sales",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVVdqRWRYeWZ3aVJNV1Z2TTcyQzVZQk5ZR3ZSMzBWTXpKLXBZaFg4TjVoR05QcEp1SjVpanlhOTI4WC14cHZObEI3UlJzVW5Ib3JZQkhmVnVwTW5rSkExT3QwR29sZVNZUGpYTklEaHJ2YmlyZ3Bteld0bGh6WDRNVTJ2M0JtOTZCMjNTNlhKaFdxWWJOeTZ2YlB3QUdZRTdZQlE?oc=5",
-      "source": "YourStory.com",
-      "published": "2026-12-24T06:00:00+00:00"
+      "title": "Tata Power deploys its first BESS-integrated EV charging station in Maharashtra",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOaWNWVDJiNTNUSkNEMVdObEZzQjZnOVBqSjhYajhyTjRLNjlUcjk0MUxkZzhvX0pHYWNxTWZYMkRvS1lHNml3NHp1WXBtWnU5S3pCQXkxYUh6Qjh5VXJfa3AyZkJOLWRNZ3BrTFZRMUJYS2FfRWphWVdrSnV5UUdQbGF6M3RvVjVWQURlMFQyaHBiT2xIWTNYaDZxQjZKaUwweEdHV2NRdFliRHVBS0E5eFBZcHI1SlJUYjBnRnRCVmFVNHFiVzVuMdIByAFBVV95cUxOaWNWVDJiNTNUSkNEMVdObEZzQjZnOVBqSjhYajhyTjRLNjlUcjk0MUxkZzhvX0pHYWNxTWZYMkRvS1lHNml3NHp1WXBtWnU5S3pCQXkxYUh6Qjh5VXJfa3AyZkJOLWRNZ3BrTFZRMUJYS2FfRWphWVdrSnV5UUdQbGF6M3RvVjVWQURlMFQyaHBiT2xIWTNYaDZxQjZKaUwweEdHV2NRdFliRHVBS0E5eFBZcHI1SlJUYjBnRnRCVmFVNHFiVzVuMQ?oc=5",
+      "source": "The Hans India",
+      "published": "2026-12-24T17:07:15+00:00"
+    },
+    {
+      "title": "India’s EU trade deal risks undoing its ₹4,150-crore EV manufacturing pitch",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQYldTX0dqSkF3bWZ1SVdJTXlVSWE4enpkYWp0Z0tITzhWa1JRMXZHYnA4YzFaMVBSVzhtcHhTUmtfeWRucmswZE5OSXZ1MHlESkdBMG5BWmhaTlhQUGdUZktPVmliYmMxWkFNdHkxeHpldnQxT2pyTC1sYXU0Mk9Ca2piS3lIMEhCSGN0V2RrMGxKTnF1bFBINUhzaUJidXhtSHBkbXctUjZwVWwxU0p2cUdURzNNM0dncUlDdGNHOUt2cnVIRngyOEg3aFh1STlfMnRv0gHaAUFVX3lxTE5lQlJ2al9QX1NoOEhuNzh2Yy10VjBVbEgxMHo2cUVnbC1vRUNrV0E1V1hrQ2QwQnhTbGp6ZFhUZkdFY1B3bGtXclQ4dUtYQm9RallpTHZ3UUU5ay12VmdEV2FHQ1Y2WUtlTFpYNmtIQnJMMzV5X1cyNEJZb0FleldIdU1lWU1oWWNuWmZlYlY1SXhvUV83UlEwam9haWhUcE1kVWN5SWl0S0V6Q25WXzJ5Z1VyUmwxVWZiZm03cEhIOEMyOVVfZjNKeUNfZmVpQ2l2RDY4S19PTTBn?oc=5",
+      "source": "BusinessLine",
+      "published": "2026-12-24T16:30:00+00:00"
+    },
+    {
+      "title": "Youdha Tej X Electric Three-Wheeler 170km Range Efficient",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOV0lvdW5tWkw0U2x3TjVCdWUyaTljNDBkQ1ZrRW5feTlVOWZReVJRRkhiODhUV3p4YV85X2FVcjBvX3pwVE5nLWV5aEpyRERPLTV1bnJpUEFjenFldFd0U1Q0MWxOd25sSnJIc1ZSMktDVE1mZVpGNlBNTlBKSXg1TXZkZTFCa1pNUzRNNmU3NUlGQUMwTTVMTkUtZ2FvOHEtWUJQU2E5N0pLQVpKN21LeWliR09YSU5xTDh3VVhEeXV4Zw?oc=5",
+      "source": "Fuel Cells Works",
+      "published": "2026-12-24T14:36:00+00:00"
+    },
+    {
+      "title": "Tata Power deploys its first Battery Energy Storage System-integrated EV charging station on NH48 in Maharashtra",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNME9vTjFBdlNFSUptTDBMcnY1cmlwZUxtMGNFeTJuOHdpVHVmbGwzMWJZNXF6aE5acGZ0NkRPVDhTcHhKRG51UWhJazlMaWc0c1l3Yjdmdi1EU2hkYk9PNUtxQVc2TWUwLVN2X1lQcUVBc2ctajF4LUoxWHhfR0kxN3ZySmJ6cUtHaUFhRjd1c0QyRDQ4Ql9HUmQxYTVub0I0UWtEendFY1lLbElpTUR0N3d0V3U4VWVqQ0FERE1Ga3QyekZaLWJ2cGZ6S01TQ2xSOGlSb251bHFKTEUyTmRaN1Zlemd0QQ?oc=5",
+      "source": "Passionate In Marketing",
+      "published": "2026-12-24T14:35:09+00:00"
+    },
+    {
+      "title": "Electricpe Enters India's Electric Two-Wheeler Segment, Achieves Operational Profitability",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQaDM5U1BLVG81QmduQktwR28wVWFhNklrS041RFJ1N1FTMm9tZ3IyZGhjVWxkWG5sbjlxejZzZzBiWC01a1hETjgweTJKSzJGU0hERnBqV2JYS2g2MWZ6NnJ4TXdhMS1iUXlFQS04VDdRdG4yb2RoWldsUTRNQVRTLXRManN2M0liQTMyd2pYS2FiVzZjSXVYVG5qVE8xZFl1UURXQnlEWEl0TVJVamZnMk9USUY1Y3RtcUE?oc=5",
+      "source": "Mena FN",
+      "published": "2026-12-24T14:05:17+00:00"
+    },
+    {
+      "title": "BMW's take on India's growing luxury EV market, localisation and charging infrastructure",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNR0ZESGpIaUUtRHdQUEFCQlF6Y19WUFZ6TzV2SDhwUkUyRmx0Qk13aTZJT1c0Tmp2UHhGU3hqWEFYa0VXX040dl84OE14Q3Vlbmk5MllMMHp2M0JRS1VDWUlPdExRbWMzemx0Y0w2anBmSi1zdndQbk9naUVCbXJnZGtSejFGbVhqQzNzdjBNTGI2Q3k5WEZJeHNxdmw5WjJtc2NSVzBUS0JqNnBtdElKYlBVWUJDcEo0Qi10QmM0OElPX3NoaVZlbTlHMFVpT3dJd3ViNk9jdDdRUldy0gHiAUFVX3lxTFA0MWxqV2VOSUdORzJweDYtRHpxcWpRcFRHWFhPQ0hleWxZaDJzZkYzZWoyY0RMajRkNXVPVUl4UTBvc01ZMDNzMmhSLU1pU0hkWFdwejBvYlc2aXhMUE9kQ3ZweUNxNHBrV3lsTm1xSk1ndjVIWExjQ1NEMVh5eE5PaDBEZUtiMWVqTFN6MkpOMkRwZFNsTDdyNVJmX1VKSU5HYUlvV0N0M2ZWbWxJa3NmV3ZtZmJRSm1YWjMzQkNzTFZUZ2hWMjJxSE1oUlNabVNQX0pzalZ0UnZvMWVocGM5dHc?oc=5",
+      "source": "ET Auto",
+      "published": "2026-12-24T13:45:10+00:00"
+    },
+    {
+      "title": "EVs top car insurance claims with highest payout, luxury cars costliest to repair: Policybazaar report",
+      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNMXpMUVRQRUpQSWJXY1dQMHdhNXMyYTViYnU3NFFUMFNUbjdiSGZ2aXI0VEc1WTlSRmpRUDZCcW1obVZLNnE2dHNVcjVRSWZrOFE1WHY2YmRXczFhdVl0U0FDTVRaekxidU9QajJ6MkxsUzVpVWVxc1lwVVMxdzNIaEE4ZTV2Z0M2N0hVbk9mRTJKRnYxeElISTZMdHhKeS0wM0kwdkVFZWRjLXZ3bzZDT1JfeTBadkwxTEpPT0h5Tms3djBPcTlRRUdXN0RWaUZueWVkTXp4RHFwdFNXNXVhVWtnWGtJRFczalRxZVR4SjFONEExc2pwalZ30gH_AUFVX3lxTE1VOW9xRHJESWlfZ2hwQ09BY3dULW5CcmkwSWZLQk16M0lfbEswWkZHbVdhYUVMSTgzcUZ4WjFrMUJvNWxHMmxZX292Q0Q5SnR3SDFJSTZyWWZlcVNVUDdHbmZXNzRVNjZpV1hMYnowYmZtSEpCM25QNmRTUjRuOW1MRUt4MFIwTzhrRkdydDdZblQwTDdwRXFBQlpyMDFOU2VYOWMwTHpEMkFENFFkQWwzMUlleHN3MWlEZkVEVndBcEpGeWc3RjJiWUNyNHF0UW5GZ3JFTzliYXlnYm5yNHVwVU1UbDktczZQZHFNeUFVc3FJM3EzNjczMHJuczdqcw?oc=5",
+      "source": "ET Auto",
+      "published": "2026-12-24T12:25:01+00:00"
+    },
+    {
+      "title": "VinFast and Green SM: From Market Expansion to Setting New Standards for Green Mobility in India",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPM19oTDJSd0RfZkVYZmgybUxqVllNNUd2Rkd3UnZuZ1JMNGZIU0FOQmxTNHpnQ2N3MFhOY0NpMWJueTNvbU93b0N3dlpMXzBRS0VjcDVPOGIyVTNrLUZMajVlMFhkZzdyRnZ4MHNQdEtGcERZRTdjU0NORFpJNGNDWjM0bGtqRUlSZi1QUWZtLUtQWTBOVVlBeDRXem9vYXhNdThZemlob2NmNm9WV2xDX0tmb0ZuTzBuemtJdTc2SDNybmxtdkpETDYwTUVrdEnSAdQBQVVfeXFMTjV0cUlXSWdoQlhhVk5PNFZrdVoySGhtZnppa2dXTEZjNG1uNDh1SUU2LXE3NGVlSlN0c1JXd2Y1UUxRWk9sXzM2YjBuQlZwNDdPSUZ5YnpLZkhQbC1BanIyRmVwdGx1ZXBUMm8yaTE4bktvTmpUMC1xODFKMU5oVG1qamRzdUtWdDZOaU5IXzlMTjRvYkliallVTU9GU2pQNmlnZk04TEtOamJSMjItRm1TSWtDVlhQUWhVSTRMTVhwQ3hlaXBiNS1CWkZ3MWpLTHAtb0I?oc=5",
+      "source": "TheWire.in",
+      "published": "2026-12-24T11:53:11+00:00"
+    },
+    {
+      "title": "New Maruti Electric SUV Spied – 3-Row Electric MPV Likely",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNEZwbVgtTV9tTjI0YWJHRl9DRnFrYnI3bExWQk5kTHQ4cHdndzlHd3NNeTBVS1owU2I3WUExbm1Jb2k3bEdsSlFnczNEYUJVVXRiQk91X2RuamVFOVFPWUlxZTlPNHpSeGVRcW4yNV90Y3A1V2dOQkZvLTFwR0NUeFBoSDRhczF3dVpV?oc=5",
+      "source": "V3Cars",
+      "published": "2026-12-24T11:48:12+00:00"
+    },
+    {
+      "title": "Hyundai to unveil new sub-4 metre electric SUV on January 16: What to expect",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQRHVrVndValJsaE1raHpFVVRLeVhzc0Q3cUdPczU0M0Zzd0pXbmhxX2J4MnotR1ZHd213QWRKcTQtUk1jd2toazZGZUUwY25tS1ozenY4S05oa0dXWjNDUnVqdHhWOVh4azIxTjc3WG1vR2NxQlprTnVRelRVc0M0eUYzdDhVT20wQ3JjM01vUXZaZUJ4NUZBM3dQMFIzZ2l1ZFZzYlR2SU1EalNacjNiVlB3S1NoWWU3MDFMQ2ZqQTQ5TEVHZnpkbXpnNERnX0RYekh3Y1p5QllEdzBE?oc=5",
+      "source": "India Today",
+      "published": "2026-12-24T10:41:37+00:00"
+    },
+    {
+      "title": "Scheme to Promote Manufacturing of Electric Passenger Cars in India (SPMEPCI)",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPaGhjR3NBR2FRaC0zMHZkUmNvUENudTRQbzdpQUZtcTMteUJ2dy1HR1Z1eDlCbjM3U0I5SUpMekxVX1YtTElCTTVzZjdaU2xqYXc5dXdNczdzc3lvWDlBZkNvRXB4MzNZY2M2NzdGd18tY0g2enBnSWs5NnRaa2d1X2ZGVzJVLVBCZk54eks3OTlaZkZ1MEQ0czFrSl9SSGVzbnQwR1o0Q3BiN1RpdXNtVDBqWldNREJUY1hz?oc=5",
+      "source": "INSIGHTS IAS",
+      "published": "2026-12-24T10:21:49+00:00"
+    },
+    {
+      "title": "How Does The Electric Suzuki Ignis Drive? First Drive Impressions Out [Video]",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1kRFBaaFl0aFVWZndJeGdZdUQ3cHlDVUpNMjRoQjJaWERYSkZTV1RlaG1WOUhJMHNXTzZXS0IwMEVSM05ZUFd4cDRicUtGZ0pkRHVtSVlGQXZFTXY1QWg3UGNhRzVpWXIxWFFFa0JxSllib1R6el9hSzZNMTk?oc=5",
+      "source": "Cartoq",
+      "published": "2026-12-24T10:14:41+00:00"
+    },
+    {
+      "title": "My EV Service To Open Second Pune Centre In Bavdhan, Plans Four More Locations",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVWFwZUQyNXgyOW9DVWY2VmxrNUJZT1V3LUxEaVdNWmRtbFpIelhNS2ZZSVUxeUdxZGxyaGVmZ1g1YlRuLW54bmphX3hoQndyb3ZaRWtiV3RHRHRNQ0VZSi1TdmJ3b0IzMlp0RjUxcHNLR1pQeWFsRzJKSnhCZ1pDOURaT0YxUmRnNUFKengweVo5NkVnTjBpV0lUb3phZUpvMTRhc1pDcG1NV3FqbHI4UmZ2Y0pIeWc?oc=5",
+      "source": "BW Auto World",
+      "published": "2026-12-24T09:38:14+00:00"
+    },
+    {
+      "title": "Skoda Peaq flagship electric SUV spotted in India for the first time",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOQ1p5ekViQ0tqYWlLZnRVLTdmRUFFY2FlNjJqN0dqa1hyYzlxRmlZNTlUSllsMVlmaVJwT2dwQnlfbHN5aWN5TEduOVZMVm1ZUnN3RFltZXFzTFF2cnctbnVaNGlIZ2lpcEkyeGZVZzd3eXBucjZuSVJCb3ZTY1lMQkNRXzlBTUUzWUdFaWhlN2lqbzF1NjhPTVlLTWE1bkgxdE5KOTJyWTFVWC03N2JxTHcxa2FOSVZWNzNpVjY5aTVaZWdMTjRWdzhaY0ZLWWdSaTFvQW4zWTBFZGvSAeABQVVfeXFMTl92dHFXeUNpUHU1RHpYUXhxNEFCR2xDUVVwM2VFcjhCOEMwQVVaWU5QSldKMTc0MkRLNVhFN2c2b3RFbWFnMTJtZTZDOVF3Zjh1TnpyTXVsMVlwRlJyd2hnSnFEUmp5VkFrUTBVVWNfYXNpWktjRHB2Rlp1bHZlb293WWliWVJYdXVqQmo3aHVLaHYxeUd1ajd2Yi1CckduNmtYVUxRbWJwU0tRanJFVmxOM0NMMjBBRDY1TmRRWDlJRy11QzlNLU9EVXNYSU9WWmpmbG9NOHJFeHMxdFR3MHA?oc=5",
+      "source": "HT Auto",
+      "published": "2026-12-24T09:25:18+00:00"
+    }
+  ],
+  "global": [
+    {
+      "title": "EV sales in the U.S. fell in 2026 without federal tax credits",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONC00dkEtSHJ3Z29Hdkp1NXBZSlp6WFBRSmNJQkwwTWRPRXNZMlU3WUdfRko1SVB5V0FlSng4QWg5MFhpeklqZlpRV19kR3ljMEdIUVp4SVFaQklPTmVOa1VPWlhZTGtHVW5NTFAwcDdfc2hiVXFVWWtITG1WTWtEaUo0WnBCYTFlaFJ2RXpCRlk3Ul95MFJsWmQ2ZWZNTmN3RUg1ZERhcw?oc=5",
+      "source": "Marketplace.org",
+      "published": "2026-12-24T23:00:00+00:00"
+    },
+    {
+      "title": "What's Next in 2027: Autonomous Driving, Batteries and EV Tech",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNHBseTJacURNT3VPbEVJZlp0WkRzbXhOX1lFZ1NVRm0ydVZ3dlFsd2JfU25DVHpRT0NQXy1fSG9OM1NRaDNHekV4T2d2X1R4QWJJUWdJaGY1ckh5dWo5Rk95dGx0SjA1LS1ia1dCOHRUeFFocUp2elB1OHZmdXZLMTRXU3lDcW9kcTFZbmp1dzhWMHdKcTZKOFdRUnptVVJjV01mOXNibElwVmc?oc=5",
+      "source": "autoevolution",
+      "published": "2026-12-24T22:20:01+00:00"
+    },
+    {
+      "title": "BYD passes Kia in EU registrations for the first time",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZHZjaXhhR01RSkJrV0s2S0lWd1pSbHJpMkE1dkdnQ0ZSeFJ4ZDN1WlZ1anpmb0VVS0dxZUhyc1pDSzlsRmpvNGkzM0N6RF81ZHVLWXR5U2pLTU9wZzJEUS1BNk9ESmpyLUhFRDJMbUtXa0dhNktmdmt2U254RmlFV2FVbGE2bHBTRHVtUGthU19RZw?oc=5",
+      "source": "GlobalChinaEV",
+      "published": "2026-12-24T20:52:34+00:00"
+    },
+    {
+      "title": "'Deeply Alarmed': Trump Administration Slams Ford's Deal With Chinese Battery Company",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1DVTc3VThFMGJEbVhlVDNQWHZkWDBDdkZhMkdRMEtkYjVIZHM4cWQ3bjVqN1NLQ09kUGF5ZDlXaEVqSXI5clZONl9Ob25EYkp1b0htRHdiMDQ2RzN3WUw4TTRWSFJBZGx1UHY3RHhhWlVFMnowSzRYTXZITQ?oc=5",
+      "source": "InsideEVs",
+      "published": "2026-12-24T20:00:52+00:00"
+    },
+    {
+      "title": "Frozen To -22 Degrees, BYD’s New EV Just Charged To 97% In Only 12 Minutes",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcWNwWUxlRmc1SlJnOXhmX3hQT3FnZW9vdU1CMjItOHN6bUtLelRrMWpyb1lUMkxybXVuSTREWDhfMU9ZMV9wVkEySHNVTWJLOHUtSFd6TTgzbzlhUkJrWk5sd2kxVTlPLUxVd3BqRzh1WEI1Sy1hUkhmMldoeFJmVQ?oc=5",
+      "source": "InsideEVs",
+      "published": "2026-12-24T19:36:07+00:00"
+    },
+    {
+      "title": "Hyundai’s new IONIQ P EV spotted with a big screen and a high-tech cabin [Video]",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdU5tamxjN3ZyZzh3cGVxb21aLW40U2I1eFJYRVhyYnRLZHNEUVhyc3VrQjhxTmxocTZ3TnJJTUE5RVE5VUdlU2VyTUN6Vm8td1FVSHFZdEpBOGJzSGNXVzdUdTVHaHktdVYzMHlDczhNdnV5dm00SkdrbkpFMF9aT3p3QWM4UUJvYmxMZUNB?oc=5",
+      "source": "Electrek",
+      "published": "2026-12-24T18:40:00+00:00"
+    },
+    {
+      "title": "Europe Is Learning An Uncomfortable Truth About Local Battery Production",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPV2VYVzRuc3QzSVNnbHd5aWF2OVZmM1FkRXYydk5iNUkzTHZVUVRIVTFrSlRfZXhBdzdDUkxubEtRREhxQ0hOQ3FMMWE0U0xMTEZpTU5UcTB0NExVUWxXR29DZUlfdTlzZFR6TjBNa3c0MDRVTHJfOERSOE5zQVl1QmN6VFYtUGF3dFJF?oc=5",
+      "source": "InsideEVs",
+      "published": "2026-12-24T18:08:14+00:00"
+    },
+    {
+      "title": "All I want for Christmas is a BYD",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPY2JmVzlkMkNETTc3X3VVZ1BYb2IwdnZiVzM5MWVWTmtoRGo4RjMyUnJDUVpBdXRvdzQ2NDNpM0h1Rjg5Mk5QM1ZzcThrX05oVWxTSE5FU0pheHZnVUhETGNrRTNzeXFEeFRVdFJLOERBRFFEeDZYS2tDS3Iya1R3ODd0X0t3bkhHMGswazZWVnd0NVNHLUd3MW9ycktKczNTSkVZYnFXN1k?oc=5",
+      "source": "Politico",
+      "published": "2026-12-24T18:00:00+00:00"
+    },
+    {
+      "title": "BYD restarts Racco kei EV shipments in Japan with manual high beams",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPT1FsM2JVQ2VmRGcwYUlwVDdaMGZsdmRQRDBWeENwUmlXSllfaXhuUC1oNE1wa2MweGtHRzZCNENEM2dIczNTV3ZxNmpIeE9YcWZaUkpRejhKcy1NSTlOLUR0ZHZBLTBmbV82b0ZxM0QzRXlvQ3FMNlF0QmlEdVFMREJzMTltSk50WnFwNEZ5WFpZdU9xdGhmT1h1YXI1VW1YbXI3NQ?oc=5",
+      "source": "GlobalChinaEV",
+      "published": "2026-12-24T17:29:56+00:00"
+    },
+    {
+      "title": "How BYD's DM-i 5.0 Super Hybrid works without a traditional multi-speed gearbox",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9mbS04dl83Mkw1RzBSdHp1U0pxejB5aENNcEE0REQtYUlLNm5xamJnV2x1X0xWck9JdVRuR09uMFBDOXNXVy1CQi1QQVNDU3FQSjZMeE8zZmJmTm1sUWF6ekdVUVVxZGkyeWJINzA4U3d2SDhPcHlZ?oc=5",
+      "source": "GlobalChinaEV",
+      "published": "2026-12-24T17:08:49+00:00"
+    },
+    {
+      "title": "America's Electric Grid Has a Missing Resource: Millions of EV Batteries",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPV2k5dzFBeWppV09ZVmlSUXNZLVN5NGhlSEdBUzFaUC02R242VENKQmFuVTZmcWc2MWp3Y0JISHRLd05vUkNyWWEtT0pzY2dIbzBJdEs0bXFqU2t6Mm9VczcwZVBJOGlTb2FVdzh1eXFuaFZ6MUZCSU1IQklZek5RaWlwNXozOXNXVmZLUHUtdXJGRk1HVk04a1l3YURwZTRmNzZSdGtjc0JfM0hTdHp4c3c5aWQ0VHZKa1E?oc=5",
+      "source": "EVWORLD.COM",
+      "published": "2026-12-24T16:59:27+00:00"
+    },
+    {
+      "title": "300 Miles Of EV Range Is The New Normal. Is 400 Next?",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1UdmZSQTZmNFMxV3BDU2NfOFV0aUQ5TmxlTU1ocmdqY1hkWEhUX01VTC1MeVZNQzJXNG9oU2R6MDc0NHVaUGdtSlMyd2Z5bnBYRjRXcnJsU0ktRFJ6dmx2aEtMdDk4WmFuZ1ZINGNjakVjZ0Nz?oc=5",
+      "source": "InsideEVs",
+      "published": "2026-12-24T16:20:28+00:00"
+    },
+    {
+      "title": "EMT Electric Minicar Launches Spring 2027 New Eco-Friendly EV",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTmI4akVPb2l5SUtISldNVWlMZkFhSm5pYjUxd3F2dXI0Z09Bem5DWXZfLUpGZENia2dLLUdpYmp6d2dqX0ZRRklpWUZPSTh3NWdHWUVLNG85eWtoNE9KeHpoekE4cVFPeUZTdElRd0xLbEc0SzluUk5kazJIcVBhNjRNYTQ0N2VYTHhqdWYtc0RjY3ppSlVWVDhQdE9ERE1QWjd0dHppUEpJcW5HcXNhdVZOaHluQUhoZFdmSmptUW1leVU?oc=5",
+      "source": "Fuel Cells Works",
+      "published": "2026-12-24T15:32:00+00:00"
+    },
+    {
+      "title": "Toyota US Electric Vehicle Sales to Surge 183 Percent by 2026",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdkExeEdsa3VvMWNCMFA5RVY0alBobFVIUWpWaVZTemUtSVdfRy1UT0htWEtCTXp6NFVKQ3NDM1hNNEdhSUNhY2c1ZXpzZ050ejNTZHVkZmZJdmNFM25HTHp2NGw4S1ByUGFBZzRjUVZMRFc2MGxPRW1zRzVaTzFtUW9CTzFkMDE0UUQ0enI0ZWNrdkc5cldIR1NZN1JKOVBfSEYxR3VDQmVQLTVxMnp3QzNUVXlhVmhvQXotSVlZeklUR0FoWDhNTg?oc=5",
+      "source": "Fuel Cells Works",
+      "published": "2026-12-24T15:03:00+00:00"
+    },
+    {
+      "title": "Sodium Batteries And EVs That Power The Grid: Inside GM's Big Energy Push",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOOHhNU05mUWdGRlJhMWNvWXlJaENWTHZLU0RpcktKMEY1UlpacklSSjhvemRCTnZZVXVCZHNjSkpYRWMyNV9VOUJrWk9Xa3RNRlNScF92eUY1OEpoUmlWQTdTblY0cDN3OUp1TXdwM2ZWRm8xS1piUVdFdXlVMU1WcWtkOA?oc=5",
+      "source": "InsideEVs",
+      "published": "2026-12-24T14:51:59+00:00"
+    }
+  ],
+  "upcoming": [
+    {
+      "title": "Hyundai to unveil new sub-4 metre electric SUV on January 16: What to expect",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNcTFfb3BmOUdqekctMG5jUGpib2t3eldTbi1UUXZaYlhRUWpVY1hOSUNtd05aRmxyWGg3UW5rc1NSM1dNRFB4X2tFMER5ZXRmRC1MTXVpZnktdGpxVzhfRFBycDJyc0VKNGU1bUxlMlN2QVZ1QUp0QjJZZVZ1RUZ2d0dhOGYzUTdYRHZ6MW5KM0EyU2VxZ2hoZzdkZTJTY2x1RzdTUVcwYXM3SkxqRUExQmFqZGczOUF6N2FLbDRsNi1tMGpycnZHX2ZxcGlxc2NzSFBpa1ZTUdIB3AFBVV95cUxQRHVrVndValJsaE1raHpFVVRLeVhzc0Q3cUdPczU0M0Zzd0pXbmhxX2J4MnotR1ZHd213QWRKcTQtUk1jd2toazZGZUUwY25tS1ozenY4S05oa0dXWjNDUnVqdHhWOVh4azIxTjc3WG1vR2NxQlprTnVRelRVc0M0eUYzdDhVT20wQ3JjM01vUXZaZUJ4NUZBM3dQMFIzZ2l1ZFZzYlR2SU1EalNacjNiVlB3S1NoWWU3MDFMQ2ZqQTQ5TEVHZnpkbXpnNERnX0RYekh3Y1p5QllEdzBE?oc=5",
+      "source": "India Today",
+      "published": "2026-12-24T10:41:37+00:00"
+    },
+    {
+      "title": "Maruti Suzuki Unveils New Electric SUV Samurai",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1OdGctbmlXbUFPYnhJd3lIOThHdk5yLVhJS2FFNXhuYjh5V3NYNGZlb0o2c2E2NTZNUjdJTW5IQVB4VnB5NDZ2MGtwT2hpOXRuTWZCelc4U3ZLV2NrV3BObFN5djRseE1jZ1FDZFlTQmpSdjBOdlpNaVNNMHo?oc=5",
+      "source": "Udaipur Kiran",
+      "published": "2026-12-24T07:44:41+00:00"
+    },
+    {
+      "title": "Porsche Electric 718 Boxster Unveiled for 2027: Key Details, Performance and India Launch",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQWFBaVRNazByendiWFVEdjU0ZFo4cHFJV1otWVEwaG9JMy1jR0xTRVU3SDNpWkVpcVNpQzJDWGh0bXBlRlBqUnBjMDRiRFJ6WjczX1B2eXFzUmZuZWZFMlRWWVMtZkFuLW5Cc3lMT01yTlNBTGFsbXE0cW4tOUU1T3Y3U05vUnV5M2pDaVBmSzBFd2t4Z0I3OW8ySzhrNjFi?oc=5",
+      "source": "UdaipurTimes.com",
+      "published": "2026-12-24T06:18:31+00:00"
     },
     {
       "title": "ElectricPe launches 5 electric scooters starting at ₹40,000 in India",
@@ -62,152 +216,10 @@
       "published": "2026-12-24T05:32:19+00:00"
     },
     {
-      "title": "Scooters Eat Into Motorcycle Market Share, EVs to Help Sales Cross 10 Million Units in FY2027",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPVlpDdnBHMGszTkhtcFBRUDY2LTFBVkxjVkJKM0VEbnRYMS1sWTA4alhGZTRGSVZUbVI2UGpCcVJIWUZ1T1gtM2dwYjgxZE5IRWplV0M1cFhHTkd0azhOREFXV2ludU1MZzJQbjJWczBuemh3ZEVNNzY5dnNJdUg1dGFNQ2pXUlZES3o4REZVSWl2WU15UlhaQWlnM2hPTTVMYlg3V01wd2pnRUIzU2diQUFRYllIOGNkLTJwVzFhc19nVmdzV212RmE4bmc2TkgzQWxVS0VWONIB3wFBVV95cUxQV1JnWWJlUHNGaUlwN2F0elV4N1NET3ctTGhlakE2Q3MtR01mdGdvN1o3TDJyVnJDRUNxSmFBQ180bXM4OVBraVgwQUlNbGFPdnh6Y2s5UWlid183VkhSbXZ0Zl9GbE9TVTZocDRRSWVxOW5xSURQRFZfYWVEanQ5SGFXenpwdDZHMFpXYWFDZjc3Y2dYQThROGhYdVhlZ0NQNkRnMmY1MUgzczA5cFFsekxKUjlOdjlnRE5mZWhfX09IYi1GMWR2SXZXa291R0syUk1ZU0p6QzlwV3drbWNR?oc=5",
-      "source": "Autocar Professional",
-      "published": "2026-12-24T04:51:46+00:00"
-    },
-    {
-      "title": "India Electric Scooter Market 2027: Tier-2, Tier-3 Cities to Lead, Says BGauss MD",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1NMzZNVm5aOWx3RHBmYnYtLWtoWlF1dkVkU3ZtNUtTYkJNRlluM0EyMTIxWnk2Q0pnSnpxc2U1RENrTkt0VDRfbi1pendiYWpYVGl4M2liWXltS3VCVHpDanZGUXRzRkVEQWdhV3BKdUFYWDNtT0U1VVhQMA?oc=5",
-      "source": "Auto India Daily",
-      "published": "2026-12-24T04:46:30+00:00"
-    },
-    {
-      "title": "India Startup News: ElectricPe Expands, Hocco Raises ₹460 Crore, Karnataka Gets Robotics Lab",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMDBleDRNeF9lekFNOG83MjB1NTBzZFNVNEZJN0Nob29UY05ZQkhzNVdVMlNsNm5RaUlvQTJ6eUMwa25WMk5WZWJVeVNNN0tWZFgxQm40akpXbDZUaUZqMk1vTnFTZ3NVRHJweGZjOVdNWk5WM3piQ2RPa1hkRzA0QU4xd1Q3WW0y?oc=5",
-      "source": "PanAsiaBiz",
-      "published": "2026-12-24T04:41:31+00:00"
-    },
-    {
       "title": "VinFast Evo, Kyo, and Kinet Electric Scooters First Ride: Specs, Features, and Launch date for India",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOeFRfY2hCcnc5VGdFWXd4cEp3N01rZGFRWVFUZ0pwNHhiMEZLZTllM2Nrc2FZNEx3NGZXMHBzV29mMFcxWkpxVGo1SnFPUTNNeURwellsVnlhWGN2bENmdnpkVFpkU3AxUVkxeHJGMTJ5YWlpeUpBN2l1aTROc2ZQRndiMExnZzJFWVpNYl9YMHkybWZnWWRkeXhNX05UY2Vqc2xHNDQ0YXhmclhxQk1xUUF3a3l3dkNqZ2Q0Zk82Tmk1UTBxaDdR?oc=5",
       "source": "iamabiker.com",
       "published": "2026-12-24T04:29:08+00:00"
-    },
-    {
-      "title": "3 All-New Tata EVs Confirmed For 2027: Safari.EV To Avinya X",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1FQWVyUU5mRFJ2X1pEck9mZnpvcjc5MVVOMV8xWURFaGMwSWpnQWlJVDlfWkgyWWtGbDhsZFA5bFBFekdXaG8wWXI1N0xDR3NOOURvckROa1MxVlozYW1YeTRjVHM3RFlHYVAtelJJRThWRHh2QkNEQ0FQUVI?oc=5",
-      "source": "Cartoq",
-      "published": "2026-12-24T03:13:04+00:00"
-    }
-  ],
-  "global": [
-    {
-      "title": "Greaves Electric Mobility wins EV Manufacturer of the Year at ETAuto EV Awards 2026",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORjUzbXIzWXZ1YUdkTS1QVHJmMGJ0NHFOREdQbmZWR3I0M1ZYM3pZLXFaUHZNUG9XRFc5VWp4c0JWSWsybTJlZW5qLWhqbnNIZnh5cUNFSUVnWlVEeTc2M29JX3o3SWR2YjdOTEtfa3NvMm1BLW42eTBKVDRqTm1lZUlnWWJzaTNIeEhuT0gxQzgtOFRBLUR0ZkpyV0JocEdlVkw5X0tmUUdyNnY0MlB4cU1pVkNoQQ?oc=5",
-      "source": "India Technology News",
-      "published": "2026-12-24T09:15:50+00:00"
-    },
-    {
-      "title": "Euro 7 Now Covers Electric Cars: What the Battery, Brake and Tyre Rules Require",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeFBncU56QjlicFFnOEE2YzhXbDV4M016RFZ0Nl9aMV9ueWVRZ2VOSDRDN0ZRMlZjZkhRbkowakxuZUE3ZWdpcE5Fb1UyRnRId2Rad2p3bGtLNDZ5MlJqbWFGRmFseDFKRjhMZHlNSFpFSXVXUnI5VHRyQ3BKeS1udzJEci1oaC1ycVZZbnpsNUVTZGt5SWc?oc=5",
-      "source": "Technology Org",
-      "published": "2026-12-24T09:07:00+00:00"
-    },
-    {
-      "title": "Warren Buffett's Berkshire made an estimated $7 billion on BYD. Now Michael Burry owns the stock too",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQ3M3RmMtTGxlSWVBaUt4cmo2anc0OXRyaEdRVzZPb2RZdVBDa2ZWRVV6dUhhWjY4Y1pYclVCYWdGRmZvUkktdjJoZUp6Z3VsRXd0WU1ITGFWbGNSNl9wTDRHNE5YVWd2S2VPUnZPbDYydTlVMlp0cjVlb2ZpX240S1JjTkkzbjQ?oc=5",
-      "source": "Fortune",
-      "published": "2026-12-24T08:39:00+00:00"
-    },
-    {
-      "title": "Christian Von Koenigsegg Says No To Electric Vehicles",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSjN1dnlNQVNNbHBZMk81TnhZV3JLR0NFRVV1bERhRlBiTlBYcXIyLS1ueVVMVGxfREs3eDN4STZITVBYS1czdFUwMldrZFh4SEpuNjZnNmVVZ2xNcjZJbEZRdzN6ak9BRGxuUGdWNEd2d3lrQ2NrUWE0ODJXTlF5T2tjUzZIc1QtakpjRlZUSEJ4YkRTR2tQakRVUQ?oc=5",
-      "source": "Motor1.com",
-      "published": "2026-12-24T07:11:32+00:00"
-    },
-    {
-      "title": "Xiaomi boosts stake in EV battery maker CALB following Sunwoda deal",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1JRlExZkpRa1E1WHhkTFZXQUplNHYyR1hmdlhQcEhwRHpvY09VaHdJNi1vXzd0clBnaHJFUTdVT0JtV3ItNTVHdzc1WFM2LXFZcFVsc2tiU3NpQ0w4WWxZY0lkUUdfcVZD?oc=5",
-      "source": "CnEVPost",
-      "published": "2026-12-24T06:13:00+00:00"
-    },
-    {
-      "title": "Pure EVs now half of China’s car sales, driven by boom in battery charging tech",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOc0dOcU00RkpLWmIza0xfSDF5QXBiUVZBWU1tdWNFLVZKTWJzYUpoZ0RXRDA1dllTR01nS0ZQdTc1UzV3VjBxRGZHUERqLXdzWEZBQlRETmhpSUg2MDZqaDZmQWJwQkktVkR2MlJlTFUtREVSbHJwZmpHcWdZYTc0OEkzanlEb0ZLTnNyMEw5N1JBRkVETXE4VEFINFFLQlpCZUdnbDNyTVZEY3NoNjN0NjlmazNNVGlrOFQ2TjBjc1pIZ2tDa3hMSUExTk9SM3lTNUtJ?oc=5",
-      "source": "South China Morning Post",
-      "published": "2026-12-24T06:00:09+00:00"
-    },
-    {
-      "title": "Toyota Prepares to Launch Solid-State EV Batteries in 2027",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOd1NfNDFQY0RHRXAwZlZYSmZFLUJKMjZYbG9lZURiVWFnR1FCMmNBSktHdl9FZEhWaVo0aENCamxiQnZsQi1aYWQ0TlVrenJ1VjN2elpZeHhoR1hYWEh1b0w4RXFvRExsdlBubkFxcFcySmhFQkNIQkpwal9IZ2FnenEycTVFLU0xUHZLeUlB?oc=5",
-      "source": "Bloom Pakistan",
-      "published": "2026-12-24T04:47:59+00:00"
-    },
-    {
-      "title": "How BYD brought megawatt flash charging to Europe's tight grids",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPaUpEMlFmNkczSGxjQ016Uk90eUlaSG4walFSX1daY3B3YnRnNXE4c3BBQ3pDSmFVR0RHMXZuS0hqN1J2aDhVNkZ4Q3p3ZDM4X2RyVVZ6Sk81Ymd1TVpWRjFLeVdSbUJzQ3ZtcGFFazVwTl9EeURveTFRRk9jTkl4V2lsQjNJNTJ4c3k2Z3NHWi1sYzZZZUp2c3VYNnNJdw?oc=5",
-      "source": "GlobalChinaEV",
-      "published": "2026-12-24T00:04:39+00:00"
-    },
-    {
-      "title": "BYD Chile Turns a Christmas Carol into a Campaign About Rising Gasoline Prices",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZm9fRzZFdUIwTndFbkE0S3FreFhicXdWVENVVFFlZTN5T0x5anRDWk5IT1ZfdjRldHJFWWJ6cEFQWjMteTdiemRudGZwbXdTUjVYVEFuY1g5Qk5nVDZvWXJRNzVMX0dWejA5V1NsMGZLSHc5LUg2OFJpYk9MR3NKSFQ4SjZvSkFWbW1lcjRxSXVrclJQa0QxaDBtTFdlTXdCbHpN?oc=5",
-      "source": "Roastbrief US",
-      "published": "2026-12-23T22:32:25+00:00"
-    },
-    {
-      "title": "Europe Is Learning An Uncomfortable Truth About Local Battery Production",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPV2VYVzRuc3QzSVNnbHd5aWF2OVZmM1FkRXYydk5iNUkzTHZVUVRIVTFrSlRfZXhBdzdDUkxubEtRREhxQ0hOQ3FMMWE0U0xMTEZpTU5UcTB0NExVUWxXR29DZUlfdTlzZFR6TjBNa3c0MDRVTHJfOERSOE5zQVl1QmN6VFYtUGF3dFJF?oc=5",
-      "source": "InsideEVs",
-      "published": "2026-12-23T21:38:48+00:00"
-    },
-    {
-      "title": "Tesla, BYD, Ford Caught in Argentina Bill to Ban China-Built Cars",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNzdDYWZMYlRmRFhFd0IyaS1aWTU2WHVOSkVrUFZ3RFlsRm43WktUcm1qOGFuQXJPUURjaWdTR1lqREJ1VHRhdDNpMEk5RHlEWEtZZmw1a0t3b3A3RWpDaEhQOFpTY1BDdGRKSzlxZlZtOFNodWJZdEVOT29PeXdXMEZuNzlnOXFsb21MU2Q5ZDNpa0lSaEQ5WWpCbUhEZ2RG?oc=5",
-      "source": "Electric Vehicles",
-      "published": "2026-12-23T20:24:41+00:00"
-    },
-    {
-      "title": "A new approach to EV charging in Atlanta and beyond",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE42U1JBdVhFbHVJVVM3M21fWGQweG8xTDdqeU51eWRXeklWV2JCejNXZXl0LXdQclpaUUhzajd5cFhVcm9scXAxRkpKMzFISm1uN0lPcUJpNk5NNnlHMkJWSzJYa3N1dzhGWG83dw?oc=5",
-      "source": "Tech Xplore",
-      "published": "2026-12-23T20:00:01+00:00"
-    },
-    {
-      "title": "Could Your EV Lower Your Electric Bill?",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPeXp3OW53cjI1SmxWVmxuRlpTN3N0ejFjSDQxWjBNZU5vUm4wNTBoeHI2T3pVd0c5d0lXYjgyU3JIUHVWYVlyTE5SLWNfd2RnT0QyZDFjSXR2aVM0ZlFpTlRQbk4xbjJ4X0sxQ3A5cHdsYXRPVGZLdmo3YXhnRUNZTQ?oc=5",
-      "source": "Energized by Edison",
-      "published": "2026-12-23T19:39:15+00:00"
-    },
-    {
-      "title": "BMW’s new EVs get a taste of BYD’s game-changing 5-minute charging tech [Video]",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORGhZeHplSDZ0YTRDWWlTOUlBT01RX05Qek8xejlYRkR2bHhVVk5ONzFaNEFYSVk1cnpsS1lZeW5DMXpZdERMcEhjTGZBbElMeFFQY0lvZXQxZXhRanN5OFBVNUc5b2U1Z3BvbTVRNi1TcktYQS1sUk42cTJmMjZUQmVlcThxR2pkbGlF?oc=5",
-      "source": "Electrek",
-      "published": "2026-12-23T18:17:00+00:00"
-    },
-    {
-      "title": "Amprius Expands US Battery Production for NDAA-Compliant Drone Markets",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMlVIMV9TSEVVdTRaRk8wOEdKeExkLWtSS3lWQTN6OFREbDFaVUlYcExmZ2diQXR3ZEd2akt5NjQ4aDFKeU1qOGIzWkNseDNvSHJKb29DYnFYZThiYWJwajgtZ05kNGhWcGx3VWhHd1JSWGM0VXg1Mk9XV2Z3NGs1RzhzWlY2ZlpZZko0UHZ2TFZORmNxWEJYLTNkVlV0bmc4T0NlTGR1NWRBcjVhMlFaN0pXV3FJSmRzZzZZeUlUb2hSQjg?oc=5",
-      "source": "Battery Technology",
-      "published": "2026-12-23T16:57:10+00:00"
-    }
-  ],
-  "upcoming": [
-    {
-      "title": "Porsche Electric 718 Boxster Unveiled for 2027: Key Details, Performance and India Launch",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQWFBaVRNazByendiWFVEdjU0ZFo4cHFJV1otWVEwaG9JMy1jR0xTRVU3SDNpWkVpcVNpQzJDWGh0bXBlRlBqUnBjMDRiRFJ6WjczX1B2eXFzUmZuZWZFMlRWWVMtZkFuLW5Cc3lMT01yTlNBTGFsbXE0cW4tOUU1T3Y3U05vUnV5M2pDaVBmSzBFd2t4Z0I3OW8ySzhrNjFi?oc=5",
-      "source": "UdaipurTimes.com",
-      "published": "2026-12-24T06:18:31+00:00"
-    },
-    {
-      "title": "ElectricPe launches 5 electric scooters starting at ₹40,000 in India",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUmhMRjllSWlCQTduMFVjQ3MxLTZjYmlIdnpUR3g3ZjZvVEkyRDVGWWlFSENaVUNHX2FZLTd2b0Fuck9FNDBpbDduU0MyUDV0SmxXQ21WVVVOcDNlTzFweXZVcnJJZ0kxc2t6NDYzdHMza2xCMHctLS1DZmw2MWlZLTV3RVlHWF9IVzU2d0I2ZjJZN0kzdHJiblZMNURuZ2xjMDFzcjRVSkNYTTBuZTMwT19B?oc=5",
-      "source": "NewsBytes",
-      "published": "2026-12-24T05:49:34+00:00"
-    },
-    {
-      "title": "VinFast Evo, Kyo, and Kinet Electric Scooters First Ride: Specs, Features, and Launch date for India",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOeFRfY2hCcnc5VGdFWXd4cEp3N01rZGFRWVFUZ0pwNHhiMEZLZTllM2Nrc2FZNEx3NGZXMHBzV29mMFcxWkpxVGo1SnFPUTNNeURwellsVnlhWGN2bENmdnpkVFpkU3AxUVkxeHJGMTJ5YWlpeUpBN2l1aTROc2ZQRndiMExnZzJFWVpNYl9YMHkybWZnWWRkeXhNX05UY2Vqc2xHNDQ0YXhmclhxQk1xUUF3a3l3dkNqZ2Q0Zk82Tmk1UTBxaDdR?oc=5",
-      "source": "iamabiker.com",
-      "published": "2026-12-24T04:29:08+00:00"
-    },
-    {
-      "title": "Youdha launches Tej X electric passenger three-wheeler at ₹2.22 lakh",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOam4zSUVCSGllVFk5U0F1UTg3NVBDMXVXSTJybi1ESkJnaEd4TzVuNjhGRHB5MlAxanNnUXpWUjI3Y1JrazlEZFRWcDJTc2ZKekVZdjRiZzY0WGNmU2VmY3F5NUw0Ti15bG1XWmg5dUN6SV9mc1ZfeDAyWThGZjE0aUNDMmtvdHpzWE1WQUhScDR3dl9DT2JCZnBScWFwR2JvVl9SQmc0bHRYRDU1b0pQU3R1UkVyVGU4VW5EU0ZvTFpzcHpzSGR1amE4aDdXZVhqR1NBemJTSEM1TDjSAeABQVVfeXFMTWhWNVN2a3YwY0IwNU5GR01rTHpuV2thZU85MGQ4c3pZZWFxUDMxMGJzaTBHdTZGR0d4c21yMHlicHFMVzJFaWNNSzN2Q0otZ3k0VWRTNy1QN3g0MTJ6NWpBdXU0QnlTaUlIVWtERTJoVDhCWWJlR1pKZlBVTjRpREJMNmxKbXFFbWlrSHNvZHZVWWs3eTI3VUZsZTQxdHdpQ1Q0QWd2UFRKaUZFcllkWEJzcm5RRmZpa2g5bXNuNFR3emctcmZLcUR4UUptenNoMTNHY2hzdnFoRl9zdEdXNXc?oc=5",
-      "source": "ET Auto",
-      "published": "2026-12-24T02:20:00+00:00"
     },
     {
       "title": "3 New Electric SUVs Launching in January 2027 – Tata, Mahindra, Hyundai",
@@ -226,6 +238,12 @@
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORVFvT0VtYVhmQU52bG9HQUlIWEZCY0VLc0R1Z2pLdTNKZFdHV1hnMEl2TTNrZVYtQTNELTBQemNnRmVJUkxRU0o0ZG9PNW1mN1Fkak9DSzVBa09CWVl2SVdSUWlud2JtVllFTmxoczRJT2oteENlZjBFc19iUUR0eFFqdE1JVXB0cUx6STNFUHFVd9IBmgFBVV95cUxQdW5XSWdZN3JPaFZkTGpDQU9Fb3FkeDJZQzA5ZnZUT0tzQmtjZnU2RTFrUC0tMjBwSmdPQzc2NFVsQm9JaUVueWhrbTU1SF9mRFFtSE15NFhlRTIxcWVfaXV3WVJPUFNIeEVkdjZvWVJ1NUdfZS1KQ0hKTko0MWlRS194ZGtJTDJrMjcwZXU2TWRpSnlReXBZYU9n?oc=5",
       "source": "NDTV",
       "published": "2026-12-23T08:04:24+00:00"
+    },
+    {
+      "title": "Mahindra Beacon 2027: Price ₹18–35 Lakh, Debut Jan 2027",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBuUy10SkY2QWVVV1VzeHJDUlhOZVlQanhuZ3ZmWlJqMTlvdjBBUEZ2Ui1wZURwN1dQRG02cVRSLW9UdHl0V1B1aWdrSUdyOHZ5SUZSTDIyRWM0QkI4?oc=5",
+      "source": "MotorOctane",
+      "published": "2026-12-23T08:00:00+00:00"
     },
     {
       "title": "Tata Safari EV and Mahindra Beacon 7-Seater Electric SUVs Launching in January 2027",
@@ -256,24 +274,6 @@
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMWFzdFZiY3lwOE00WnNod2pfdWhRbkxmbG92b2d5M0F5U2lJYnhnWDFucVJUQ1pGX3BYb1gzbkJrNEtlajRURlpjY0ZVc1BDbHVKLW9IdTUwWFh4aERFc1NXQjRyVUF6Zm1ZNlA5VXpFbnlYOVFPQVJlWEtSeE5nb2pPUWoyUnhoNWxnWFFaa29vblFNcFhnYmpsLVBDSnpMUnJ3MEp1SU1DTTl6?oc=5",
       "source": "India Car News",
       "published": "2026-12-23T06:18:50+00:00"
-    },
-    {
-      "title": "Maruti YMC 7-Seat Electric MPV Launch in Feb 2027: Price, Battery & Samurai Name Watch",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbEF0NnlVSnBXRXhpV0dqdDM0ZFp4WUc1WFowYlk2aVJNanhfWE1nNmhwbXF4b2t6a2RIcS1QVm5ERV9hdW5UMlJ4U2VSeUZfZEpxTU1jRjctUXpScFlNVm80dDVfUWY4NjNtU1c5c3Vfb1d4ZjZHUzlOZ01GWDlkUWdya2w?oc=5",
-      "source": "CarLelo",
-      "published": "2026-12-23T06:12:02+00:00"
-    },
-    {
-      "title": "New Sub-4m SUVs Launched In India In 2026: Maruti Brezza, Tata Punch, Kia Syros EV And More",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQ214OU1vaUljVllVRTJRMTRyS2hFblBQNmRkTjlhYUwxYk84eUNiS0x0Sm5aSTVnY0M4NjhmMjdPZHNHUzBjN1BMSERmVXNKNkM1a2JCcHFVWm9xa0R2VDJNVTNjZE5LUWt4bVNQb3JmUFpvQWdrdzVUUWhkaW5WdkNMX2lvaWhKbTJxcjJWMTZtTkNXbER2Z1ZaYWdhSlc3X1JPLW1GdF9hamZTV1IxRkFuWjNPVi11ZGo0cFVnbzJNU1hVeWtFSnc1WXVtMXRj0gHYAUFVX3lxTE1lSC1IZWUzd2RkRGtaX01IbFBaRUx1Y0NIdWdyd0s2cmgtczR3bkNhTHVFN1FpeGhvNUxqT1k4VF9Qand3TFRpQnBMTU5LUmhQc3FERjVBWTVDVzZTLUhKR1JxSlZvb3JpcUIwd0lkamNScXloc2hpVldNLUJoT0VCMTllemNlQ3AxY3NoT0JqOVZDNFhiRmJxQ1gtQTVWOEtOQzVxM2NWUEsydE1xNjBWbXowUEdBVVhWX3g2TFU2V3RFc3NUTVFuWFRMT2NfOG9URHhJbE1VLQ?oc=5",
-      "source": "CarDekho",
-      "published": "2026-12-23T04:34:00+00:00"
-    },
-    {
-      "title": "Saudi Arabia's Ceer Exobot Electric SUV Patented In India, Does It Have A Launch Plan?",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcEIwRnNra1VFWjJuTzFaZFhnZGhJVEE0Q0puQ2xVS3c1X0UyVllPeS1UOW1PMXVQcC14WnFkRktIR2MtOWV6VmlOajM4SWZMazR4VEh0aE5Qa1FHTlZXODZkclFObXpkaVJzejJCck9oenBBRDcyS1lDY2dOcjVhTmhzazBiSGxnczZNME8yRThnazlkRDFnUnM5R3dONHdheE81OTltOFBfV2dMajB2cHh1a2tqRW95M0xvVldZeEo?oc=5",
-      "source": "BW Auto World",
-      "published": "2026-12-23T02:27:57+00:00"
     }
   ]
 }
